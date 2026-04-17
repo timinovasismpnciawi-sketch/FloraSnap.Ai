@@ -1,0 +1,8 @@
+{
+  "name": "FloraSnap 🌿",
+  "description": "A Gen-Z styled plant identifier that classifies plants into Monocots or Dicots using advanced AI with student-friendly explanations.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
